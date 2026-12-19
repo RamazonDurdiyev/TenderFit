@@ -1,0 +1,8 @@
+/* Base styles come from MUI CssBaseline; keep this file minimal. */
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  min-width: 320px;
+}

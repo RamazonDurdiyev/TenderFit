@@ -1,0 +1,13 @@
+{
+  "name": "@tenderfit/snapshot",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Rate-limited fetcher and data-quality report for public etender.uzex.uz data. Zero runtime dependencies; runs on Node >= 24 type stripping.",
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "fetch": "node src/fetch-snapshot.ts",
+    "report": "node src/spike-report.ts",
+    "typecheck": "tsc -p tsconfig.json"
+  }
+}

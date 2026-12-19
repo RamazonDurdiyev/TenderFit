@@ -1,0 +1,620 @@
+{
+  "runId": "2026-12-19T11-27-19-883Z",
+  "source": "https://etender.uzex.uz",
+  "startedAt": "2026-12-19T11:27:19.883Z",
+  "finishedAt": "2026-12-19T11:27:52.035Z",
+  "status": "complete",
+  "stopReason": null,
+  "policy": {
+    "minIntervalMs": 1100,
+    "timeoutMs": 30000,
+    "maxRetries": 3,
+    "backoffBaseMs": 3000,
+    "userAgent": "TenderFit-snapshot/0.1 (open-data research; sequential, rate-limited)",
+    "pageSize": 200,
+    "maxPagesPerQuery": 10,
+    "categoryDealsMonths": 24,
+    "buyerDealsMonths": 13,
+    "recentDealPages": 10,
+    "demoCategory": "furniture"
+  },
+  "entries": [
+    {
+      "dataset": "tenders",
+      "query": "open",
+      "page": 1,
+      "file": "raw/tenders/open/0001.json",
+      "method": "POST",
+      "url": "https://apietender.uzex.uz/api/common/TradeList",
+      "requestBody": {
+        "From": 1,
+        "To": 200,
+        "System_Id": 0
+      },
+      "status": 200,
+      "rows": 200,
+      "totalCount": 838,
+      "fetchedAt": "2026-12-19T11:27:19.900Z",
+      "durationMs": 124,
+      "sha256": "618c3455acccff22e474358d434bbf530ba9f152d44c6fdf54d866b373049b6c"
+    },
+    {
+      "dataset": "tenders",
+      "query": "open",
+      "page": 2,
+      "file": "raw/tenders/open/0002.json",
+      "method": "POST",
+      "url": "https://apietender.uzex.uz/api/common/TradeList",
+      "requestBody": {
+        "From": 201,
+        "To": 400,
+        "System_Id": 0
+      },
+      "status": 200,
+      "rows": 200,
+      "totalCount": 838,
+      "fetchedAt": "2026-12-19T11:27:21.007Z",
+      "durationMs": 53,
+      "sha256": "16a34ac522792175119c947154f96178bc136e55bb9c2e4a3f157caefe62fe1e"
+    },
+    {
+      "dataset": "tenders",
+      "query": "open",
+      "page": 3,
+      "file": "raw/tenders/open/0003.json",
+      "method": "POST",
+      "url": "https://apietender.uzex.uz/api/common/TradeList",
+      "requestBody": {
+        "From": 401,
+        "To": 600,
+        "System_Id": 0
+      },
+      "status": 200,
+      "rows": 200,
+      "totalCount": 838,
+      "fetchedAt": "2026-12-19T11:27:22.112Z",
+      "durationMs": 121,
+      "sha256": "a9098b51fa32455877e6a67f829a4c625e60b5a5358e5cdeb276110d4f641af4"
+    },
+    {
+      "dataset": "tenders",
+      "query": "open",
+      "page": 4,
+      "file": "raw/tenders/open/0004.json",
+      "method": "POST",
+      "url": "https://apietender.uzex.uz/api/common/TradeList",
+      "requestBody": {
+        "From": 601,
+        "To": 800,
+        "System_Id": 0
+      },
+      "status": 200,
+      "rows": 200,
+      "totalCount": 838,
+      "fetchedAt": "2026-12-19T11:27:23.227Z",
+      "durationMs": 47,
+      "sha256": "23dd90d9c8633e264b79d29927d03d5c441199b52c6ff40ba8387debdc7a2705"
+    },
+    {
+      "dataset": "tenders",
+      "query": "open",
+      "page": 5,
+      "file": "raw/tenders/open/0005.json",
+      "method": "POST",
+      "url": "https://apietender.uzex.uz/api/common/TradeList",
+      "requestBody": {
+        "From": 801,
+        "To": 1000,
+        "System_Id": 0
+      },
+      "status": 200,
+      "rows": 38,
+      "totalCount": 838,
+      "fetchedAt": "2026-12-19T11:27:24.329Z",
+      "durationMs": 106,
+      "sha256": "7b5d3127cddcefe0a12f77219cdac0b7be385292cc80419ea0da931f303f068d"
+    },
+    {
+      "dataset": "deals-recent",
+      "query": "all",
+      "page": 1,
+      "file": "raw/deals-recent/all/0001.json",
+      "method": "POST",
+      "url": "https://apietender.uzex.uz/api/common/DealsList",
+      "requestBody": {
+        "From": 1,
+        "To": 200,
+        "System_Id": 0,
+        "currencyId": null
+      },
+      "status": 200,
+      "rows": 200,
+      "totalCount": 166703,
+      "fetchedAt": "2026-12-19T11:27:25.439Z",
+      "durationMs": 1107,
+      "sha256": "204644ad3665f2c6f9027a6b3d89a2585f44d12881450b3663f758da38a21fa5"
+    },
+    {
+      "dataset": "deals-recent",
+      "query": "all",
+      "page": 2,
+      "file": "raw/deals-recent/all/0002.json",
+      "method": "POST",
+      "url": "https://apietender.uzex.uz/api/common/DealsList",
+      "requestBody": {
+        "From": 201,
+        "To": 400,
+        "System_Id": 0,
+        "currencyId": null
+      },
+      "status": 200,
+      "rows": 199,
+      "totalCount": 166703,
+      "fetchedAt": "2026-12-19T11:27:26.549Z",
+      "durationMs": 1137,
+      "sha256": "f211ca69d4b0b4c2cf9dd35c27944da2322d5b677d03ce1da9420e685ad4634b"
+    },
+    {
+      "dataset": "deals-keyword",
+      "query": "01-mebel",
+      "page": 1,
+      "file": "raw/deals-keyword/01-mebel/0001.json",
+      "method": "POST",
+      "url": "https://apietender.uzex.uz/api/common/DealsList",
+      "requestBody": {
+        "From": 1,
+        "To": 200,
+        "System_Id": 0,
+        "currencyId": null,
+        "Keyword": "mebel"
+      },
+      "status": 200,
+      "rows": 199,
+      "totalCount": 218,
+      "fetchedAt": "2026-12-19T11:27:27.689Z",
+      "durationMs": 803,
+      "sha256": "be5c6b8231fd2e89b256e08a868ab54bdbc84b6ecce8e68b55042a54395faa55"
+    },
+    {
+      "dataset": "deals-keyword",
+      "query": "02-u43c43543143543b",
+      "page": 1,
+      "file": "raw/deals-keyword/02-u43c43543143543b/0001.json",
+      "method": "POST",
+      "url": "https://apietender.uzex.uz/api/common/DealsList",
+      "requestBody": {
+        "From": 1,
+        "To": 200,
+        "System_Id": 0,
+        "currencyId": null,
+        "Keyword": "мебел"
+      },
+      "status": 200,
+      "rows": 199,
+      "totalCount": 1539,
+      "fetchedAt": "2026-12-19T11:27:28.793Z",
+      "durationMs": 1333,
+      "sha256": "6172f6a6d49526d08faa1408894d8c99f6832c2b2f44bd5c28f0b98785bc4f7a"
+    },
+    {
+      "dataset": "deals-keyword",
+      "query": "03-stol",
+      "page": 1,
+      "file": "raw/deals-keyword/03-stol/0001.json",
+      "method": "POST",
+      "url": "https://apietender.uzex.uz/api/common/DealsList",
+      "requestBody": {
+        "From": 1,
+        "To": 200,
+        "System_Id": 0,
+        "currencyId": null,
+        "Keyword": "stol"
+      },
+      "status": 200,
+      "rows": 27,
+      "totalCount": 27,
+      "fetchedAt": "2026-12-19T11:27:30.129Z",
+      "durationMs": 912,
+      "sha256": "3e92cacdf60628df5ab2638f25992f63fddb0ee233b689d60ea6feab207802f3"
+    },
+    {
+      "dataset": "deals-keyword",
+      "query": "04-u44144243e43b",
+      "page": 1,
+      "file": "raw/deals-keyword/04-u44144243e43b/0001.json",
+      "method": "POST",
+      "url": "https://apietender.uzex.uz/api/common/DealsList",
+      "requestBody": {
+        "From": 1,
+        "To": 200,
+        "System_Id": 0,
+        "currencyId": null,
+        "Keyword": "стол"
+      },
+      "status": 200,
+      "rows": 199,
+      "totalCount": 322,
+      "fetchedAt": "2026-12-19T11:27:31.234Z",
+      "durationMs": 498,
+      "sha256": "fc2c5a1492b49a8868c729dec293a745b86a666e55493aac246766bd7afdacca"
+    },
+    {
+      "dataset": "deals-keyword",
+      "query": "05-stul",
+      "page": 1,
+      "file": "raw/deals-keyword/05-stul/0001.json",
+      "method": "POST",
+      "url": "https://apietender.uzex.uz/api/common/DealsList",
+      "requestBody": {
+        "From": 1,
+        "To": 200,
+        "System_Id": 0,
+        "currencyId": null,
+        "Keyword": "stul"
+      },
+      "status": 200,
+      "rows": 19,
+      "totalCount": 19,
+      "fetchedAt": "2026-12-19T11:27:32.341Z",
+      "durationMs": 415,
+      "sha256": "0f919c7e03cd16118eb3ad132e38a29cabd93d00163e4528642d9a1ec1609c77"
+    },
+    {
+      "dataset": "deals-keyword",
+      "query": "06-u44144244343b",
+      "page": 1,
+      "file": "raw/deals-keyword/06-u44144244343b/0001.json",
+      "method": "POST",
+      "url": "https://apietender.uzex.uz/api/common/DealsList",
+      "requestBody": {
+        "From": 1,
+        "To": 200,
+        "System_Id": 0,
+        "currencyId": null,
+        "Keyword": "стул"
+      },
+      "status": 200,
+      "rows": 122,
+      "totalCount": 122,
+      "fetchedAt": "2026-12-19T11:27:33.444Z",
+      "durationMs": 779,
+      "sha256": "d50ad08203e4feb0c0d10c7b69bc814007288da9bd91cdc3ff59d0231eb18236"
+    },
+    {
+      "dataset": "deals-keyword",
+      "query": "07-shkaf",
+      "page": 1,
+      "file": "raw/deals-keyword/07-shkaf/0001.json",
+      "method": "POST",
+      "url": "https://apietender.uzex.uz/api/common/DealsList",
+      "requestBody": {
+        "From": 1,
+        "To": 200,
+        "System_Id": 0,
+        "currencyId": null,
+        "Keyword": "shkaf"
+      },
+      "status": 200,
+      "rows": 13,
+      "totalCount": 13,
+      "fetchedAt": "2026-12-19T11:27:34.544Z",
+      "durationMs": 439,
+      "sha256": "b154f1447f38158c8cb0e7c40e271dfe2d53b9699120b57a9978cc93c32b9953"
+    },
+    {
+      "dataset": "deals-keyword",
+      "query": "08-u44843a430444",
+      "page": 1,
+      "file": "raw/deals-keyword/08-u44843a430444/0001.json",
+      "method": "POST",
+      "url": "https://apietender.uzex.uz/api/common/DealsList",
+      "requestBody": {
+        "From": 1,
+        "To": 200,
+        "System_Id": 0,
+        "currencyId": null,
+        "Keyword": "шкаф"
+      },
+      "status": 200,
+      "rows": 93,
+      "totalCount": 93,
+      "fetchedAt": "2026-12-19T11:27:35.644Z",
+      "durationMs": 1222,
+      "sha256": "767d3ca98088932c04bcde1227a13613128b8ac48b4ed7a5eb1e814cb8ab80a2"
+    },
+    {
+      "dataset": "deals-keyword",
+      "query": "09-kreslo",
+      "page": 1,
+      "file": "raw/deals-keyword/09-kreslo/0001.json",
+      "method": "POST",
+      "url": "https://apietender.uzex.uz/api/common/DealsList",
+      "requestBody": {
+        "From": 1,
+        "To": 200,
+        "System_Id": 0,
+        "currencyId": null,
+        "Keyword": "kreslo"
+      },
+      "status": 200,
+      "rows": 13,
+      "totalCount": 13,
+      "fetchedAt": "2026-12-19T11:27:36.868Z",
+      "durationMs": 396,
+      "sha256": "fc533c00189e2d979bc6852619c13893b6dc789afec9d91b9c1e49ba53338fdb"
+    },
+    {
+      "dataset": "deals-keyword",
+      "query": "10-u43a44043544143b",
+      "page": 1,
+      "file": "raw/deals-keyword/10-u43a44043544143b/0001.json",
+      "method": "POST",
+      "url": "https://apietender.uzex.uz/api/common/DealsList",
+      "requestBody": {
+        "From": 1,
+        "To": 200,
+        "System_Id": 0,
+        "currencyId": null,
+        "Keyword": "кресл"
+      },
+      "status": 200,
+      "rows": 53,
+      "totalCount": 53,
+      "fetchedAt": "2026-12-19T11:27:37.971Z",
+      "durationMs": 972,
+      "sha256": "3d087a8764b014b0e278b761ecb040475f27119995d366ea0cddd460fae2e7c4"
+    },
+    {
+      "dataset": "deals-keyword",
+      "query": "11-divan",
+      "page": 1,
+      "file": "raw/deals-keyword/11-divan/0001.json",
+      "method": "POST",
+      "url": "https://apietender.uzex.uz/api/common/DealsList",
+      "requestBody": {
+        "From": 1,
+        "To": 200,
+        "System_Id": 0,
+        "currencyId": null,
+        "Keyword": "divan"
+      },
+      "status": 200,
+      "rows": 5,
+      "totalCount": 5,
+      "fetchedAt": "2026-12-19T11:27:39.072Z",
+      "durationMs": 421,
+      "sha256": "54130c6dc1cee525a644bee4899a63e551143503684c61bfa230c4786c1afc3c"
+    },
+    {
+      "dataset": "deals-keyword",
+      "query": "12-u43443843243043d",
+      "page": 1,
+      "file": "raw/deals-keyword/12-u43443843243043d/0001.json",
+      "method": "POST",
+      "url": "https://apietender.uzex.uz/api/common/DealsList",
+      "requestBody": {
+        "From": 1,
+        "To": 200,
+        "System_Id": 0,
+        "currencyId": null,
+        "Keyword": "диван"
+      },
+      "status": 200,
+      "rows": 11,
+      "totalCount": 11,
+      "fetchedAt": "2026-12-19T11:27:40.186Z",
+      "durationMs": 657,
+      "sha256": "155e10d36065da0b004c3c8060216eb6e400a1227bc4f160688ef6f5a0df22ce"
+    },
+    {
+      "dataset": "deals-keyword",
+      "query": "13-parta",
+      "page": 1,
+      "file": "raw/deals-keyword/13-parta/0001.json",
+      "method": "POST",
+      "url": "https://apietender.uzex.uz/api/common/DealsList",
+      "requestBody": {
+        "From": 1,
+        "To": 200,
+        "System_Id": 0,
+        "currencyId": null,
+        "Keyword": "parta"
+      },
+      "status": 200,
+      "rows": 23,
+      "totalCount": 23,
+      "fetchedAt": "2026-12-19T11:27:41.301Z",
+      "durationMs": 407,
+      "sha256": "93a96bd2449ddcfe0aaa57c4084b31815ede2698abed0c79a4aaf4d64112f2c7"
+    },
+    {
+      "dataset": "deals-keyword",
+      "query": "14-u43f430440442430",
+      "page": 1,
+      "file": "raw/deals-keyword/14-u43f430440442430/0001.json",
+      "method": "POST",
+      "url": "https://apietender.uzex.uz/api/common/DealsList",
+      "requestBody": {
+        "From": 1,
+        "To": 200,
+        "System_Id": 0,
+        "currencyId": null,
+        "Keyword": "парта"
+      },
+      "status": 200,
+      "rows": 182,
+      "totalCount": 181,
+      "fetchedAt": "2026-12-19T11:27:42.414Z",
+      "durationMs": 1736,
+      "sha256": "0c09fe0c2a6193349aa874f84bd5ce74a3d5c5c2e93f9690cf532a42ca49578d"
+    },
+    {
+      "dataset": "deals-keyword",
+      "query": "15-u43a44043e432430442",
+      "page": 1,
+      "file": "raw/deals-keyword/15-u43a44043e432430442/0001.json",
+      "method": "POST",
+      "url": "https://apietender.uzex.uz/api/common/DealsList",
+      "requestBody": {
+        "From": 1,
+        "To": 200,
+        "System_Id": 0,
+        "currencyId": null,
+        "Keyword": "кроват"
+      },
+      "status": 200,
+      "rows": 49,
+      "totalCount": 49,
+      "fetchedAt": "2026-12-19T11:27:44.153Z",
+      "durationMs": 1064,
+      "sha256": "fa6cc8c6a6e17a89974ae7913772269c339e511ae0c86adf4b8a16f893b2a466"
+    },
+    {
+      "dataset": "deals-keyword",
+      "query": "16-karavot",
+      "page": 1,
+      "file": "raw/deals-keyword/16-karavot/0001.json",
+      "method": "POST",
+      "url": "https://apietender.uzex.uz/api/common/DealsList",
+      "requestBody": {
+        "From": 1,
+        "To": 200,
+        "System_Id": 0,
+        "currencyId": null,
+        "Keyword": "karavot"
+      },
+      "status": 200,
+      "rows": 1,
+      "totalCount": 1,
+      "fetchedAt": "2026-12-19T11:27:45.263Z",
+      "durationMs": 492,
+      "sha256": "0578928225df3c9675dfe057908471b9165f01513d38dadf9f3d8cae0af3dda4"
+    },
+    {
+      "dataset": "deals-keyword",
+      "query": "17-u44144243543b43b430436",
+      "page": 1,
+      "file": "raw/deals-keyword/17-u44144243543b43b430436/0001.json",
+      "method": "POST",
+      "url": "https://apietender.uzex.uz/api/common/DealsList",
+      "requestBody": {
+        "From": 1,
+        "To": 200,
+        "System_Id": 0,
+        "currencyId": null,
+        "Keyword": "стеллаж"
+      },
+      "status": 200,
+      "rows": 41,
+      "totalCount": 41,
+      "fetchedAt": "2026-12-19T11:27:46.378Z",
+      "durationMs": 530,
+      "sha256": "d4485c8cb33e74d8fa3e07972757093fbdc5f4ff459b7aadc1efcdcb072afa01"
+    },
+    {
+      "dataset": "deals-keyword",
+      "query": "18-javon",
+      "page": 1,
+      "file": "raw/deals-keyword/18-javon/0001.json",
+      "method": "POST",
+      "url": "https://apietender.uzex.uz/api/common/DealsList",
+      "requestBody": {
+        "From": 1,
+        "To": 200,
+        "System_Id": 0,
+        "currencyId": null,
+        "Keyword": "javon"
+      },
+      "status": 200,
+      "rows": 4,
+      "totalCount": 4,
+      "fetchedAt": "2026-12-19T11:27:47.480Z",
+      "durationMs": 458,
+      "sha256": "8944d9939a39fb42b23be35291b837929463fd697e38a48b6530fc8308c5b734"
+    },
+    {
+      "dataset": "deals-buyer",
+      "query": "200626780",
+      "page": 1,
+      "file": "raw/deals-buyer/200626780/0001.json",
+      "method": "POST",
+      "url": "https://apietender.uzex.uz/api/common/DealsList",
+      "requestBody": {
+        "From": 1,
+        "To": 200,
+        "System_Id": 0,
+        "currencyId": null,
+        "CustomerTin": "200626780"
+      },
+      "status": 200,
+      "rows": 140,
+      "totalCount": 140,
+      "fetchedAt": "2026-12-19T11:27:48.582Z",
+      "durationMs": 690,
+      "sha256": "cccf60011c38f1a547c81c7444e9bfeb9c2b55757f23f81d92c22e094fdf0375"
+    },
+    {
+      "dataset": "deals-buyer",
+      "query": "200714363",
+      "page": 1,
+      "file": "raw/deals-buyer/200714363/0001.json",
+      "method": "POST",
+      "url": "https://apietender.uzex.uz/api/common/DealsList",
+      "requestBody": {
+        "From": 1,
+        "To": 200,
+        "System_Id": 0,
+        "currencyId": null,
+        "CustomerTin": "200714363"
+      },
+      "status": 200,
+      "rows": 201,
+      "totalCount": 364,
+      "fetchedAt": "2026-12-19T11:27:49.684Z",
+      "durationMs": 784,
+      "sha256": "56abc3443b065d13697a93cee96db1c54145ce3008f81588307b3528b27635bb"
+    },
+    {
+      "dataset": "deals-buyer",
+      "query": "303020732",
+      "page": 1,
+      "file": "raw/deals-buyer/303020732/0001.json",
+      "method": "POST",
+      "url": "https://apietender.uzex.uz/api/common/DealsList",
+      "requestBody": {
+        "From": 1,
+        "To": 200,
+        "System_Id": 0,
+        "currencyId": null,
+        "CustomerTin": "303020732"
+      },
+      "status": 200,
+      "rows": 200,
+      "totalCount": 836,
+      "fetchedAt": "2026-12-19T11:27:50.789Z",
+      "durationMs": 226,
+      "sha256": "698256caf6aac7017674bd739c110ec6c026ec53854a31326e5fc413f742d10f"
+    },
+    {
+      "dataset": "deals-buyer",
+      "query": "311894188",
+      "page": 1,
+      "file": "raw/deals-buyer/311894188/0001.json",
+      "method": "POST",
+      "url": "https://apietender.uzex.uz/api/common/DealsList",
+      "requestBody": {
+        "From": 1,
+        "To": 200,
+        "System_Id": 0,
+        "currencyId": null,
+        "CustomerTin": "311894188"
+      },
+      "status": 200,
+      "rows": 199,
+      "totalCount": 391,
+      "fetchedAt": "2026-12-19T11:27:51.891Z",
+      "durationMs": 140,
+      "sha256": "86c6a279f11ac73921bfb09722512107ae4b60cdd910936ac3b2b0f9ead74792"
+    }
+  ]
+}

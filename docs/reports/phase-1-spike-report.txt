@@ -1,0 +1,113 @@
+# Phase 1 data spike — snapshot 2026-12-19T11-27-19-883Z
+status=complete, requests=29, report time=2026-12-19T11:29:42.625Z
+
+## Tenders (TradeList)
+rows=838, unique=838, reported total=838, still open now=838
+type_id: 1=784, 2=54
+currency: UZS=804, USD=30, EUR=3, CNY=1
+null / blank rates:
+  display_no                0 / 838  0.0%
+  name                      0 / 838  0.0%
+  seller_name               0 / 838  0.0%
+  seller_tin                0 / 838  0.0%
+  cost                      0 / 838  0.0%
+  currency_codeabc          0 / 838  0.0%
+  start_date                0 / 838  0.0%
+  end_date                  0 / 838  0.0%
+  region_name             256 / 838  30.5%
+  district_name            10 / 838  1.2%
+  category_name           838 / 838  100.0%
+region null but district set: 256 (districts: Чилонзор тумани=61, Олмазор тумани=52, Юнусобод тумани=36, Шайхонтоҳур тумани=24, Мирзо Улуғбек тумани=22)
+regions: null=256, Сурхандарё вилояти=100, Қашқадарё вилояти=84, Тошкент вилояти=68, Қорақалпоғистон Республикаси=52, Самарқанд вилояти =52, Жиззах вилояти=47, Андижон вилояти=38, Наманган вилояти=36, Навоий вилояти=31, Фарғона вилояти=28, Бухоро вилояти=24, Сирдарё вилояти=11, Хоразм вилояти=11
+
+## Deals (DealsList)
+rows fetched=2392, unique deals=2177, reported total on site=166703
+  deals-recent   requests=2, rows=399
+  deals-keyword  requests=18, rows=1253
+  deals-buyer    requests=4, rows=740
+baseline (unfiltered recent 398 deals) spans 2026-12-15T12:51:47.000Z .. 2026-12-19T11:08:10.000Z
+null / blank rates on the unfiltered baseline:
+  display_no                0 / 398  0.0%
+  trade_id                  0 / 398  0.0%
+  category_name             0 / 398  0.0%
+  customer_name             0 / 398  0.0%
+  customer_inn              0 / 398  0.0%
+  provider_name             0 / 398  0.0%
+  provider_inn              8 / 398  2.0%
+  start_cost                0 / 398  0.0%
+  deal_cost                 0 / 398  0.0%
+  currency_name             0 / 398  0.0%
+  participants_count        0 / 398  0.0%
+  deal_date                 0 / 398  0.0%
+currency_name: Сум=395, Доллар=3
+participants_count distribution: 2:217, 3:99, 4:41, 5:22, 1:7, 6:6, 7:3, 8:2, 9:1
+
+## Category matches (title keyword classifier)
+category      open lots   baseline deals (unbiased sample)
+  furniture            5        5 / 398 (1.3%)
+  computers            9        6 / 398 (1.5%)
+  stationery           0        0 / 398 (0.0%)
+  construction        76       67 / 398 (16.8%)
+  food                 7        7 / 398 (1.8%)
+  medical             25       10 / 398 (2.5%)
+  unclassified open lots: 716 / 838
+
+## DEMO_CATEGORY = furniture
+open lots: 5  (non-UZS: 0)
+deals classified furniture: 857 total, 217 in last 24 months
+  with participants_count: 217 (engine needs >= 10); median participants = 3
+  provider_inn null: 0
+server keyword hits=1091, rejected by local classifier=240
+
+buyer deal queries: 4, rows=740, rows whose customer_inn != requested TIN: 0
+  lot 529731 buyer 200626780: 20 deals/12m, top supplier share 20.0%
+  lot 529692 buyer 200626780: 20 deals/12m, top supplier share 20.0%
+  lot 530810 buyer 311894188: 199 deals/12m, top supplier share 6.0%
+  lot 527926 buyer 303020732: 154 deals/12m, top supplier share 7.1%
+  lot 529093 buyer 200714363: 145 deals/12m, top supplier share 11.7%
+lots whose buyer has >= 5 deals in 12 months: 5 / 5
+
+## Sample: open furniture lots
+  [529731] ends 2026-12-21T18:23:11 | 1882100000 UZS | Самарқанд вилояти /Пастдарғом тумани | Самарканд мебел
+  [529692] ends 2026-12-21T18:23:28 | 1784750000 UZS | Қашқадарё вилояти/Қарши | Qashqadaryo mebel
+  [530810] ends 2026-12-22T09:37:06 | 33600000 UZS | ∅/Олмазор тумани | ПҚ-239 ЛОТ №4 (Позициялаш кресло-ёстиғи)
+  [527926] ends 2026-12-22T16:21:36 | 28510272 UZS | Андижон вилояти/Aндижон шаҳри | AKBni stellaji bilan birga demontaj qilish va Andijon shahridagi MMO omboriga olib borish
+  [529093] ends 2026-12-24T08:57:19 | 9861912 UZS | Самарқанд вилояти /Самарқанд шаҳри | Кровать КМ-1.32/2000х900 с матрасом з/р
+
+## Sample: furniture deals (random 15)
+  [143536] 2025-01-30T09:55:21 n=15 | Халқ банки 4-ҳудуд (Навоий, Самарқанд ва Бухоро) банк хизматлари марказлари учун ягона стандартдаги мебел жиҳозларини тайёрлаш ва харид қилиш.
+  [175382] 2026-09-17T17:53:47 n=4 | ““Toshtemiryo’lloyiha” MЧЖ фаолиятида фойдаланиш учун мебель жиҳозларини харид қилиш”
+  [169921] 2026-06-02T17:36:27 n=12 | Паст кучланиш таксимловчи курилмалари (РУНН-0,4кВ) учун шкафлар, урнатиш назорати ва ускуналарни ишга тушириш хизмати билан бирга (Техник топширикга мувофик)
+  [175705] 2026-09-24T16:02:39 n=3 | Фаргона вилоятидаги Умумтаълим мактабларига мебел жихозлар харид килиш, етказиб бериш хамда урнатиш.
+  [180515] 2026-12-18T15:21:42 n=2 | Ошхона  мебеллари з/р
+  [177638] 2026-11-02T16:34:39 n=2 | 294.Toshkent shahar, Toshkent va Buxoro viloyatidagi maktabgacha ta’lim tashkilotlari uchun mebel va boshqa jihozlarni xarid qilish
+  [169053] 2026-05-08T18:44:08 n=3 | SHNGQCHB Sho‘rtan koni yotoqxonasi uchun mebellar xarid qilish
+  [142624] 2025-01-09T14:29:13 n=7 | “BYD Uzbekistan Factory” МЧЖ ҚК эхтиёжидан келиб чиқиб  меҳмонҳона биноси учун зарур бўлган мебелларни харид қилиш
+  [141774] 2024-12-19T16:48:48 n=4 | Юмшок ва каттик мебел жихозларини сотиб олиш ҳаражатлари
+  [174474] 2026-08-26T19:11:05 n=3 | янгидан куриладиган, реконструкция ва мукаммал таъмирланадиган умумтаълим мактаблар учун мебел ва бошка жихозлар харид килиш  (2-лот).
+  [153482] 2025-06-16T19:58:06 n=4 | Приобретение мебели (Пиима)
+  [164028] 2025-12-22T11:57:36 n=3 | Ta'lim muassasalari uchun mebel jihozlarini sotib olish (HPL)
+  [155448] 2025-07-17T17:00:41 n=2 | Sanoat mebellarini sotib olish
+  [153090] 2025-06-10T12:33:39 n=2 | Кўргазма ускуналари ва мебелларини ижарага олиш
+  [177227] 2026-10-24T12:54:07 n=2 | Toshkent viloyati Bo‘stonliq tumanidagi 34-sonli umumiy o‘rta ta’lim maktabi mebel jihozlarini xarid qilish
+
+## Sample: keyword hits rejected by classifier (random 15)
+  [88296] Оптический коммутатор, телекоммуникационный шкаф
+  [85792] Стоматологик стулларини таъмирлаш учун.
+  [171283] "Sitologiya, gistologiya, immunogistokimyo, FISH, kariotiplash va bakteriologiya bo‘yicha laboratoriya xizmatlarini ko‘rsatish uchun autsorser kompaniyani tanlash»
+  [158142] Жамият Насос станцияларида техник топшириққа асосан сув насослари электрдвигателларини бошқарув шкафларини ўрнатиш, фойдаланишда тайёр ҳолда топшириш
+  [103105] Портативная цифровая цветная ультразвуковая допплеровская система экспертные класс и гинекологическое кресло электрическое
+  [163480] Закупку электрические шкафы защити в части РЗиА по проекту «Строительство ВЛ35 и реконструкция подстанции Чимён 110/35/10 кВ в Бостанлыкском районе Ташкентской области.
+  [177363] Ixtisoslashtirilgan ta’lim muassasalari agentligi tizimidagi ta’lim muassasalarining o‘quvchi-yoshlari o‘rtasida sportning mini futbol, stol tennisi turlari bo‘yicha “Rahbar kubogi” sport musobaqasini
+  [83157] O‘zbekiston Respublikasining yangi tahrirdagi Mehnat kodeksiga muvofiq "Turon bank"ATB Xodimlar bilan ishlash departamentining ichki lokal xujjatlarini ishlab chiqish va Mehnat kodeksi yuzasidan  xodi
+  [177542] ПП-186_ЛОТ №5 (Операционный стол электрический, Лампа бестеневая операционная)
+  [138180] Закупка столового и другого оборудование для вновь строящихся дошкольных учреждений (81)
+  [118147] Услуга по обслуживанию общественного питания АО "Navoiyazot" в столовой общепита №6 (аутсорсинг)
+  [147136] Ремонт и модернизация шкафа управления типа ШРД 9201 1А 31 27 П и шкафа пульта управления ПУ ДСП
+  [113104] Прокат толстолистовой
+  [144141] Разработка проектно-сметной документации включая сводное экспертное заключение объекта: «Текущий ремонт здания столовой и устройство беседки перед зданием профкома на территории Бухарского НПЗ
+  [153890] Текущий ремонт здания столовой и устройство беседки перед зданием профкома на территории Бухарского НПЗ
+
+## Decision
+open furniture lots 5 (need >= 10); furniture deals 217 (need >= 30)
+NO-GO
