@@ -8,12 +8,21 @@ import {
   type Profile,
   ReferenceResponseSchema,
   VerdictResponseSchema,
+  type VerdictValue,
 } from './contracts';
 import { requestJson } from './http-client';
+
+export const LOT_SORTS = ['endAt', 'newest', 'budget', 'match'] as const;
+export type LotSort = (typeof LOT_SORTS)[number];
+export const CLOSING_IN_DAYS = [3, 7, 14] as const;
 
 export interface LotFilters {
   category?: string;
   region?: string;
+  closingInDays?: number;
+  /** Needs a profile, as does `sort: 'match'`; both are left out of the request without one. */
+  verdict?: VerdictValue;
+  sort?: LotSort;
 }
 
 export interface LotListParams extends LotFilters {
@@ -26,15 +35,20 @@ export function getReference(signal?: AbortSignal) {
   return requestJson('/reference', { schema: ReferenceResponseSchema, signal });
 }
 
-export function getLots({ category, region, page, pageSize, profile }: LotListParams, signal?: AbortSignal) {
+export function getLots(
+  { category, region, closingInDays, verdict, sort = 'endAt', page, pageSize, profile }: LotListParams,
+  signal?: AbortSignal,
+) {
   return requestJson('/lots', {
     schema: LotListResponseSchema,
     signal,
     query: {
       category,
       region,
+      closingInDays,
+      verdict: profile ? verdict : undefined,
       status: 'open',
-      sort: 'endAt',
+      sort: sort === 'match' && !profile ? 'endAt' : sort,
       page,
       pageSize,
       // The backend expects all three profile params together, or none.

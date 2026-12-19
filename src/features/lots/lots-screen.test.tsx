@@ -10,15 +10,17 @@ import { LotsScreen } from './lots-screen';
 
 const push = vi.fn();
 const replace = vi.fn();
+let search = '';
 vi.mock('next/navigation', () => ({
   useRouter: () => ({ push, replace }),
   usePathname: () => '/lots',
-  useSearchParams: () => new URLSearchParams(),
+  useSearchParams: () => new URLSearchParams(search),
 }));
 
 beforeEach(() => {
   push.mockReset();
   replace.mockReset();
+  search = '';
 });
 
 describe('LotsScreen', () => {
@@ -53,6 +55,53 @@ describe('LotsScreen', () => {
     await screen.findAllByRole('article');
     expect(screen.getByText(/hukmni ko'rish uchun profilni to'ldiring/i)).toBeInTheDocument();
     expect(screen.queryByText('KIR')).not.toBeInTheDocument();
+  });
+
+  it('sends sort and filters from the URL to the backend', async () => {
+    writeProfile(syntheticProfile);
+    search = 'sort=match&verdict=KIR&closingInDays=7';
+    const fetchSpy = mockApi([
+      { path: '/reference', body: syntheticReference },
+      { path: '/lots', body: syntheticLotList },
+    ]);
+    renderWithProviders(<LotsScreen />);
+    await screen.findAllByRole('article');
+
+    const query = fetchSpy.mock.calls.map(([u]) => new URL(String(u))).find((u) => u.pathname === '/api/lots')!.searchParams;
+    expect(query.get('sort')).toBe('match');
+    expect(query.get('verdict')).toBe('KIR');
+    expect(query.get('closingInDays')).toBe('7');
+  });
+
+  it('leaves match sorting and the verdict filter out without a profile, and ignores bad values', async () => {
+    search = 'sort=match&verdict=KIR&closingInDays=999';
+    const fetchSpy = mockApi([
+      { path: '/reference', body: syntheticReference },
+      { path: '/lots', body: syntheticLotList },
+    ]);
+    renderWithProviders(<LotsScreen />);
+    await screen.findAllByRole('article');
+
+    const query = fetchSpy.mock.calls.map(([u]) => new URL(String(u))).find((u) => u.pathname === '/api/lots')!.searchParams;
+    expect(query.get('sort')).toBe('endAt');
+    expect(query.has('verdict')).toBe(false);
+    expect(query.has('closingInDays')).toBe(false);
+    expect(screen.queryByRole('combobox', { name: 'Hukm' })).not.toBeInTheDocument();
+  });
+
+  it('writes a chosen sort to the URL', async () => {
+    mockApi([
+      { path: '/reference', body: syntheticReference },
+      { path: '/lots', body: syntheticLotList },
+    ]);
+    const user = userEvent.setup();
+    renderWithProviders(<LotsScreen />);
+    await screen.findAllByRole('article');
+
+    expect(screen.getByRole('button', { name: 'Muddati yaqin' })).toHaveAttribute('aria-pressed', 'true');
+    expect(screen.queryByRole('button', { name: 'Menga mos' })).not.toBeInTheDocument();
+    await user.click(screen.getByRole('button', { name: 'Qiymati katta' }));
+    expect(replace).toHaveBeenCalledWith('/lots?sort=budget', { scroll: false });
   });
 
   it('shows the empty state', async () => {
